@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#16212a" />
+    <title>خان ویلا | سامانهٔ مدیریت املاک</title>
+    <link rel="icon" type="image/png" href="/khan-villa-erp/assets/khan-villa-logo.png" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('kv-theme');
+          var theme = saved === 'dark' || saved === 'light'
+            ? saved
+            : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/khan-villa-erp/assets/index-YgxDOhp1.js"></script>
+    <link rel="stylesheet" crossorigin href="/khan-villa-erp/assets/index-BN3JEJlj.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
