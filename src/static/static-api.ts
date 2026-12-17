@@ -3,7 +3,7 @@ import initSqlJs from 'sql.js';
 import wasmUrl from 'sql.js/dist/sql-wasm.wasm?url';
 import { Buf, bytesOf } from './buffer';
 
-const DB_KEY = 'kv-pages-db-v1';
+const DB_KEY = 'kv-pages-db-v2';
 const COOKIE_KEY = 'kv-pages-cookie-v1';
 
 function u8ToBase64(u8: Uint8Array): string {

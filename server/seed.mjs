@@ -100,7 +100,7 @@ export function seedDatabase(db) {
   const passwordHash = hashPassword('demo1234');
   const staffDefs = [
     { key: 'admin', code: 'DEMO-STAFF-001', username: 'admin', full_name: 'سارا مهدوی', role: 'system_admin', title: 'مدیر سامانه', unit: 4, supervisor: null },
-    { key: 'manager', code: 'DEMO-STAFF-002', username: 'manager', full_name: 'رضا خان‌زاده', role: 'executive_manager', title: 'مدیر مجموعه', unit: 4, supervisor: null },
+    { key: 'manager', code: 'DEMO-STAFF-002', username: 'manager', full_name: 'آقای کاظمی', role: 'executive_manager', title: 'مدیر مجموعه', unit: 4, supervisor: null },
     { key: 'sales.manager', code: 'DEMO-STAFF-003', username: 'sales.manager', full_name: 'مهدی رستمی', role: 'sales_manager', title: 'مدیر فروش', unit: 4, supervisor: null },
     { key: 'finance.manager', code: 'DEMO-STAFF-004', username: 'finance.manager', full_name: 'الهام کاظمی', role: 'finance_manager', title: 'مدیر مالی', unit: 3, supervisor: null },
     { key: 'contract.manager', code: 'DEMO-STAFF-005', username: 'contract.manager', full_name: 'پریسا نعمتی', role: 'contract_manager', title: 'مسئول قراردادها', unit: 3, supervisor: null },
