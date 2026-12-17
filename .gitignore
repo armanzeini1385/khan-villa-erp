@@ -8,3 +8,4 @@ data/*.sqlite
 *.log
 qa-output
 .DS_Store
+pages-dist

@@ -53,7 +53,7 @@ export default function Login({ theme, toggleTheme, onLoggedIn }: { theme: 'ligh
       </button>
       <div className="login-art">
         <div className="login-logo">
-          <img src="/assets/khan-villa-logo.png" alt="خان ویلا" />
+          <img src={`${import.meta.env.BASE_URL}assets/khan-villa-logo.png`} alt="خان ویلا" />
         </div>
         <span className="demo-badge on-dark"><i className="demo-dot" /> DEMO ENVIRONMENT</span>
         <h1>سامانهٔ مدیریت املاک خان ویلا</h1>

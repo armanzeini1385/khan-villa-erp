@@ -195,7 +195,7 @@ function Shell({ me, route, onLogout, theme, toggleTheme }: { me: Me; route: Rou
     <div className="app-shell">
       <aside className={sidebarOpen ? 'sidebar open' : 'sidebar'} aria-label="ناوبری اصلی">
         <div className="brand-card">
-          <img src="/assets/khan-villa-logo.png" alt="خان ویلا" />
+          <img src={`${import.meta.env.BASE_URL}assets/khan-villa-logo.png`} alt="خان ویلا" />
         </div>
         <div className="sidebar-section-label">فضای کاری</div>
         <nav className="nav-list">

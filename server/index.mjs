@@ -1870,3 +1870,5 @@ const server = http.createServer(async (req, res) => {
 server.listen(PORT, HOST, () => {
   console.log(`[khan-villa] API server ready on http://${HOST}:${PORT} — DEMO ENVIRONMENT`);
 });
+
+export { handleApi, HttpError };
